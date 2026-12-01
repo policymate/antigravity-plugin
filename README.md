@@ -57,5 +57,12 @@ feedback on recommendations. Changes to a shared space apply to every member.
 
 ## Support
 
-Email [help@policymate.io](mailto:help@policymate.io) or read the guides
-at [policymate.io](https://policymate.io).
+Email [help@policymate.io](mailto:help@policymate.io) or read the
+[MCP server documentation](https://docs.policymate.io/mcp-server/introduction).
+
+## License
+
+The files in this repository are released under the [MIT License](LICENSE).
+The PolicyMate name and logo are trademarks of PolicyMate SAS and are not
+covered by this license. Using the PolicyMate service requires a PolicyMate
+account.

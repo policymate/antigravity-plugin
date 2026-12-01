@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "policymate",
   "displayName": "PolicyMate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search legislation, regulation, hearings and transcripts, and read your PolicyMate feed, daily briefings and upcoming events.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
@@ -16,7 +16,7 @@
   },
   "homepage": "https://policymate.io",
   "repository": "https://github.com/policymate/antigravity-plugin",
-  "license": "Proprietary",
+  "license": "MIT",
   "keywords": [
     "policy",
     "legislation",
