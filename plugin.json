@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "policymate",
   "displayName": "PolicyMate",
-  "version": "1.0.1",
-  "description": "Search legislation, regulation, hearings and transcripts, and read your PolicyMate feed, daily briefings and upcoming events.",
+  "version": "1.0.2",
+  "description": "Search legislation, regulation, hearings, and policy developments, and follow real-time intelligence, briefings, and upcoming events.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "What are the three most important updates in my PolicyMate feed this week?",
